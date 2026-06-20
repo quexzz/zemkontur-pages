@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#062a4a">
+  <title>ЗемКонтур — учет земельных сделок</title>
+  <script type="module" crossorigin src="./assets/index-B3KrbVfC.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-Bj13zdgs.css">
+</head>
+<body>
+  <div id="login-screen" class="login-screen">
+    <div class="login-art" aria-hidden="true">
+      <div class="brand brand--large"><span class="brand-mark">ЗК</span><span>ЗемКонтур<small>Единая система учета</small></span></div>
+      <div class="login-message">
+        <span class="eyebrow">Управление земельными активами</span>
+        <h1>Вся работа с участками — в едином контуре</h1>
+        <p>Клиенты, сделки, документы, ответственные и оплаты доступны руководителю в реальном времени.</p>
+      </div>
+      <div class="land-lines"></div>
+    </div>
+    <form id="login-form" class="login-card">
+      <div>
+        <span class="login-kicker">Добро пожаловать</span>
+        <h2>Вход в систему</h2>
+        <p>Используйте учетную запись руководителя</p>
+      </div>
+      <label>Логин<input id="login" autocomplete="username" value="director" required></label>
+      <label>Пароль<div class="password-field"><input id="password" type="password" autocomplete="current-password" value="1234" required><button id="toggle-password" type="button" aria-label="Показать пароль">◉</button></div></label>
+      <div id="login-error" class="login-error"></div>
+      <button class="button button--primary button--wide" type="submit">Войти в систему <span>→</span></button>
+      <div class="demo-hint"><span>Демо-доступ</span><code>director</code><i>•</i><code>1234</code></div>
+    </form>
+  </div>
+
+  <div id="app" class="app is-hidden">
+    <aside class="sidebar">
+      <div class="brand"><span class="brand-mark">ЗК</span><span>ЗемКонтур<small>Учет земельных сделок</small></span></div>
+      <nav id="navigation" class="navigation"></nav>
+      <div class="sidebar-bottom">
+        <button id="help-button" class="support-card"><span>?</span><span><b>Нужна помощь?</b><small>Сценарий демонстрации</small></span></button>
+        <button id="logout" class="logout-button"><span>↪</span> Выйти</button>
+      </div>
+    </aside>
+    <main class="workspace">
+      <header class="topbar">
+        <div><button id="menu-toggle" class="menu-toggle">☰</button><span id="breadcrumbs" class="breadcrumbs">Главная / Панель управления</span></div>
+        <div class="topbar-actions">
+          <button class="icon-button" aria-label="Уведомления">♢<span class="notification-dot"></span></button>
+          <button id="profile-button" class="profile-button"><span class="avatar">КВ</span><span><b>Кирилл Венцюлис</b><small>Руководитель</small></span><i>⌄</i></button>
+        </div>
+      </header>
+      <section id="content" class="content"></section>
+    </main>
+  </div>
+  <button id="sidebar-backdrop" class="sidebar-backdrop is-hidden" type="button" aria-label="Закрыть меню"></button>
+
+  <div id="modal" class="modal is-hidden" role="dialog" aria-modal="true"><div id="modal-content" class="modal-card"></div></div>
+  <div id="toast" class="toast"></div>
+</body>
+</html>
